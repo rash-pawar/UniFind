@@ -1,0 +1,42 @@
+# UniFind – Campus Lost and Found Management System
+
+## About the Project
+UniFind is a web-based campus lost and found management system that helps students report, search, and claim lost or found belongings within their college campus.
+
+## Features
+- Student Registration and Login
+- Student Dashboard
+- Report Lost Items
+- Report Found Items
+- Browse and Search Items
+- Submit Claim Requests
+- View My Reported Items
+- Admin Dashboard
+- Manage and Close Item Reports
+
+## Technologies Used
+- Java
+- Spring MVC
+- JSP
+- Hibernate
+- JPA
+- MySQL
+- HTML and CSS
+- Maven
+- Apache Tomcat 11
+
+## Database
+MySQL database: `unifind_db`
+
+Main tables:
+- students
+- items
+
+## Project Purpose
+To make the campus lost and found process simple, organized, and accessible to students.
+
+## Developer
+Rashmi Pawar
+
+## Project Status
+Academic Course Project
